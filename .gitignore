@@ -1,0 +1,4 @@
+# Csak a kész oldal megy fel; minden más (PDF, agent-instrukciók, nyers adatok, szkriptek) helyi marad.
+*
+!.gitignore
+!index.html
